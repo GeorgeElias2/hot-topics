@@ -1,0 +1,68 @@
+/* #1ca220, #79ec7f, #ffffff */
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    font-size: 0.75rem;
+    line-height: 1.5;
+    margin: 0;
+}
+
+h1 {
+    font-family: 'Merriweather', serif;
+    font-size: 3rem;
+}
+
+h2 {
+    font-family: 'Merriweather', serif;
+    font-size: 1.25rem;
+}
+
+header {
+    background: #1ca220;
+    color: #ffffff;
+    text-align: center;
+    padding: .5rem;
+}
+
+footer {
+    background: #1ca220;
+    color: white;
+    text-align: center;
+    font-size: smaller;
+    line-height: 80%;
+    padding: .5rem;
+}
+
+.masthead {
+    background: url('../img/header.jpg') no-repeat center;
+    background-size: cover;
+    padding: 3rem;
+    color: white;
+}
+
+nav a {
+    margin: 0 10px;
+    font-size: 1rem;
+    color: white;
+}
+
+article {
+    padding: 1rem;
+    text-align: center;
+}
+
+article p {
+    text-align: left;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+figure img {
+    width: 40%;
+    display: block;
+    margin: auto;
+    background-color: #79ec7f;
+}
